@@ -2,7 +2,7 @@
 
 Every http request been received by running instance of the stem skeleton cell is passed through chain of 'middleware' handlers eventually ending with http response. Such actions of receiving http requests, reacting upon their information and sending http responses can be mapped as http api. 
 
-The 'middleware' handlers are simple functions who's own purpose is to read, write and transform request & response objects. Such example 'middleware' handlers are implementations of session store, cookie parsing, http request body parsing & etc.
+The 'middleware' handlers are simple functions who's purpose is to read, write and transform request & response objects. Such example 'middleware' handlers are implementations of session store, cookie parsing, http request body parsing & etc.
 
 # Implementation notes
 
