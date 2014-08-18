@@ -4,6 +4,7 @@
 * `/build` folder is also mounted at `/` root location. 
 * All files found in `/context/client/` ending with `.bundle.js` will be [browserified](https://github.com/substack/node-browserify) and saved as static assets in `/build/js` folder with the same filename
 * All files found in `/context/styles/` ending with `.bundle.css` will be preprocessed by [less](https://github.com/less/less.js) and saved as static assets in `/build/css` folder with the same filename
+* running `node ./node_modules/.bin/angel build` will build all javascript and css bundles in production mode (minified and obfuscated)
 
 # Simple example
 
