@@ -1,7 +1,3 @@
-# organic-stem-skeleton introduction
-
-
-
 ## what
 
 Organic-stem-skeleton is just a source code repo hosted @github.
